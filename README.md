@@ -36,12 +36,15 @@ eclipse, intellij
 
 <h3> 🌱 About Me </h3>
 
-<a href = "https://github.com/chi980"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/>
-<a href = ""> <img alt="Tistory" src ="https://img.shields.io/badge/Tistory-white.svg?&style=for-the-badge"/>https://velog.io</a>
+<a href = "https://github.com/chi980"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?&style=for-the-badge&logo=GitHub&logoColor=white"/></a>
+<a href="https://velog.io/@cme0813/posts"><img alt="Velog" src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/></a>
 
 
 <h3> 💻 Algorithm </h3>
+
+[![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=chi980)](https://solved.ac/profile/chi980)
 [![코드트리|실력진단-chi980](https://banner.codetree.ai/v1/banner/chi980)](https://www.codetree.ai/profiles/chi980)
+
 <h3> ✨ Dev log </h3>
 
 ![](./profile-3d-contrib/profile-south-season-animate.svg)
